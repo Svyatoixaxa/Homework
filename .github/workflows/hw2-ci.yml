@@ -2,7 +2,7 @@ name: HW2 — проверка ML
 
 on:
   push:
-    branches: [main, Homework-1, homework-2]
+    branches: [main, Homework-1, Homework2]
   pull_request:
   workflow_dispatch:
 
